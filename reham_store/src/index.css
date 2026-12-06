@@ -1,0 +1,156 @@
+@import "tailwindcss";
+
+@theme {
+  --font-cairo: 'Cairo', system-ui, -apple-system, sans-serif;
+  --font-tajawal: 'Tajawal', system-ui, -apple-system, sans-serif;
+  
+  /* Brand Identity Tokens: Reham Stationery */
+  --color-brand-indigo: #2d126b;
+  --color-brand-purple: #3f169f;
+  --color-brand-dark: #17063d;
+  --color-brand-pink: #e4007f;
+  --color-brand-pink-hover: #cc0072;
+  --color-brand-pink-light: #fdf2f8;
+
+  /* Primary Palette: Deep Royal Indigo / Purple ("مكتبة" & Back-to-school) */
+  --color-primary-50: #f8f5ff;
+  --color-primary-100: #f0e9fe;
+  --color-primary-200: #e2d5fc;
+  --color-primary-300: #c8b0f8;
+  --color-primary-400: #a681f2;
+  --color-primary-500: #834eec;
+  --color-primary-600: #6c32df;
+  --color-primary-700: #5720c9;
+  --color-primary-800: #42169c;
+  --color-primary-900: #2d126b;
+  --color-primary-950: #17063d;
+
+  /* Accent Palette: Vivid Hot Magenta / Fuchsia Pink ("ريهام") */
+  --color-accent-50: #fdf2f8;
+  --color-accent-100: #fce7f3;
+  --color-accent-200: #fbcfe8;
+  --color-accent-300: #f472b6;
+  --color-accent-400: #f03e8e;
+  --color-accent-500: #e4007f;
+  --color-accent-600: #cc0072;
+  --color-accent-700: #a7005e;
+  --color-accent-800: #87034c;
+  --color-accent-900: #6f0840;
+  --color-accent-950: #400123;
+
+  /* Blue classes mapped directly to Brand Indigo/Purple for full UI synergy */
+  --color-blue-50: #f8f5ff;
+  --color-blue-100: #f0e9fe;
+  --color-blue-200: #e2d5fc;
+  --color-blue-300: #c8b0f8;
+  --color-blue-400: #a681f2;
+  --color-blue-500: #834eec;
+  --color-blue-600: #6c32df;
+  --color-blue-700: #5720c9;
+  --color-blue-800: #42169c;
+  --color-blue-900: #2d126b;
+  --color-blue-950: #17063d;
+}
+
+@layer base {
+  *, ::before, ::after {
+    border-color: #e2e8f0;
+    box-sizing: border-box;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    overflow-x: hidden;
+    width: 100%;
+  }
+
+  body {
+    background-color: #f8fafc;
+    color: #1e293b;
+    overflow-x: hidden;
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* Universal responsive media resets */
+  img, svg, video, canvas, audio, iframe, embed, object {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* Ensure text doesn't cause horizontal overflow */
+  p, h1, h2, h3, h4, h5, h6, span, a, li, blockquote {
+    overflow-wrap: break-word;
+  }
+
+  /* Safe interactive touch target on mobile */
+  button, input, select, textarea, a {
+    touch-action: manipulation;
+  }
+
+  /* Custom clean scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #f1f5f9;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+  }
+}
+
+/* Safe area padding utilities for modern smartphones */
+@utility pb-safe {
+  padding-bottom: max(1rem, env(safe-area-inset-bottom, 1rem));
+}
+
+@utility pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+/* Animations & glass effects */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulseSubtle {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.03); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-pulse-subtle {
+  animation: pulseSubtle 2.5s infinite ease-in-out;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+.glass-header {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+}

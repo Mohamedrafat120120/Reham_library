@@ -1,0 +1,44 @@
+{
+  "name": "reham-bookstore-backend",
+  "version": "1.0.0",
+  "description": "Unified REST API Backend for Reham Bookstore Storefront & Admin Panel",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "seed": "node src/seeds/seedAll.js",
+    "seed:categories": "node src/seeds/seedCategories.js",
+    "seed:settings": "node src/seeds/seedStoreSettings.js",
+    "bootstrap:super-admin": "node src/seeds/bootstrapSuperAdmin.js",
+    "verify:models": "node src/seeds/verifyModels.js",
+    "test:auth": "node src/tests/auth.test.js",
+    "test:products": "node src/tests/productsAndCategories.test.js",
+    "test:cart": "node src/tests/cartAndWishlist.test.js",
+    "test:orders": "node src/tests/ordersAndCheckout.test.js",
+    "test:coupons": "node src/tests/couponsAndPromotions.test.js",
+    "test:reviews": "node src/tests/reviewsAndRatings.test.js",
+    "test:settings": "node src/tests/storeSettings.test.js",
+    "test:e2e": "node src/tests/e2eAudit.test.js",
+    "test:smtp": "node src/tests/smtpDelivery.test.js",
+    "test:all": "node src/tests/auth.test.js && node src/tests/productsAndCategories.test.js && node src/tests/cartAndWishlist.test.js && node src/tests/ordersAndCheckout.test.js && node src/tests/couponsAndPromotions.test.js && node src/tests/reviewsAndRatings.test.js && node src/tests/storeSettings.test.js && node src/tests/e2eAudit.test.js && node src/tests/smtpDelivery.test.js",
+    "test": "npm run test:all"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.10.0",
+    "morgan": "^1.10.0",
+    "nodemailer": "^10.6.3",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}

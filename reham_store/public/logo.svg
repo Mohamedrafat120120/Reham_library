@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 100" fill="none">
+  <!-- Brand Color Definitions -->
+  <defs>
+    <filter id="softGlow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#2d126b" flood-opacity="0.12" />
+    </filter>
+  </defs>
+
+  <!-- Left Side: "Back To School" Doodle Badge -->
+  <g transform="translate(4, 12)" filter="url(#softGlow)">
+    <!-- Decorative dashed oval loop -->
+    <path d="M 38 6 A 30 32 0 1 0 68 44" fill="none" stroke="#2d126b" stroke-width="1.8" stroke-dasharray="4 3" stroke-linecap="round" opacity="0.85" />
+    <path d="M 64 26 C 72 20 74 14 70 11 C 67 8 58 14 52 22" fill="none" stroke="#2d126b" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.6" />
+    
+    <!-- Dots & details -->
+    <circle cx="16" cy="22" r="2.5" fill="#2d126b" />
+    <circle cx="21" cy="16" r="1.5" fill="#2d126b" opacity="0.7" />
+    <circle cx="27" cy="72" r="2.8" fill="#2d126b" />
+    <circle cx="70" cy="28" r="2" fill="#e4007f" />
+    <circle cx="68" cy="62" r="1.8" fill="#2d126b" opacity="0.6" />
+
+    <!-- "Back To:" Text -->
+    <text x="38" y="34" font-family="'Cairo', system-ui, sans-serif" font-weight="800" font-size="14" fill="#2d126b" text-anchor="middle">
+      Back To:
+    </text>
+
+    <!-- "School" Text -->
+    <text x="39" y="54" font-family="'Cairo', system-ui, sans-serif" font-weight="900" font-size="17" fill="#2d126b" text-anchor="middle" letter-spacing="-0.3">
+      School
+    </text>
+
+    <!-- Doodle Airplane -->
+    <g transform="translate(58, 46) rotate(10)">
+      <polygon points="0,20 18,0 8,15" fill="#2d126b" />
+      <polygon points="8,15 18,0 14,22" fill="#3d1887" />
+      <polygon points="8,15 14,22 9,25" fill="#e4007f" />
+    </g>
+  </g>
+
+  <!-- Divider Line -->
+  <line x1="88" y1="14" x2="88" y2="86" stroke="#e2d5fc" stroke-width="1.5" stroke-linecap="round" opacity="0.6" />
+
+  <!-- Center/Right: Visual Identifier Typography -->
+  <g transform="translate(94, 0)">
+    <!-- 1. "مكتبة" in Deep Brand Indigo -->
+    <text x="105" y="27" font-family="'Cairo', 'Tajawal', system-ui, sans-serif" font-size="24" font-weight="900" fill="#2d126b" text-anchor="middle" letter-spacing="0.5">
+      مكتبـة
+    </text>
+
+    <!-- 2. "ريهام" in Signature Vivid Fuchsia Pink -->
+    <text x="105" y="55" font-family="'Cairo', 'Tajawal', system-ui, sans-serif" font-size="33" font-weight="900" fill="#e4007f" text-anchor="middle" letter-spacing="0.8">
+      ريهـام
+    </text>
+
+    <!-- 3. "Rehamstationery" -->
+    <text x="105" y="71" font-family="'Outfit', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="600" text-anchor="middle" letter-spacing="0.5">
+      <tspan fill="#e4007f" font-weight="700">Reham</tspan><tspan fill="#2d126b" font-weight="500">stationery</tspan>
+    </text>
+
+    <!-- 4. "أدوات مكتبية - هدايا - لعب اطفال" in Fuchsia Pink -->
+    <text x="105" y="85" font-family="'Cairo', system-ui, sans-serif" font-size="10" font-weight="700" fill="#e4007f" text-anchor="middle">
+      أدوات مكتبية - هدايا - لعب أطفال
+    </text>
+
+    <!-- 5. Bottom Solid Brand Block -->
+    <rect x="75" y="92" width="60" height="5" rx="2.5" fill="#2d126b" />
+  </g>
+</svg>
